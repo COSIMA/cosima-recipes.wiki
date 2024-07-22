@@ -22,6 +22,6 @@ The steps outlined in [[0. Prerequisites to contributing]] are represented by th
   <img src="https://github.com/user-attachments/assets/9ddd45ea-7b05-48da-9027-b6d1ed62e84e" width="1000"/>
 </p>
 
-## Have a question?
+# Have a question?
 
 You can reach out to the broader COSIMA community by creating a post (or search for an existing one) in the [Hive](https://forum.access-hive.org.au/c/cosima/29). Don't be shy!
