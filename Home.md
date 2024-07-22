@@ -2,9 +2,11 @@ Welcome to the cosima-recipes wiki!
 
 ["COSIMA exists to reap the benefits of collaboration"](https://cosima.org.au/index.php/about-2/ethics/). **We welcome and encourage contributions from everyone**, be that contribution in the form of:
 
- - Code (like what you can find in this `recipes` repository)
- - A new tool (like the python package to run [regional configurations of mom6](https://github.com/COSIMA/regional-mom6))
- - An idea or suggestion for improvement (you can see examples of these on this repository's [Issues](https://github.com/COSIMA/cosima-recipes/issues))
+- A question (via a new [issue](https://github.com/COSIMA/cosima-recipes/issues)) about something that doesn't make sense to you.
+- Reporting a bug 🐞, that is, something that doesn't seem to be working (again, via a new [issue](https://github.com/COSIMA/cosima-recipes/issues)).
+- An idea or suggestion for improvement (you can see examples of these on this repository's [Issues](https://github.com/COSIMA/cosima-recipes/issues)).
+- Code for something you feel it's useful but we don't have an example/tutorial yet.
+- A new tool (like the python package to run [regional configurations of mom6](https://github.com/COSIMA/regional-mom6)).
 
 If you are new to the community, before contributing, there are some things you should do to set up your own "version" of the recipes to work from. For steps on how to set up this workflow, check out [[0. Prerequisites to contributing]].
 
