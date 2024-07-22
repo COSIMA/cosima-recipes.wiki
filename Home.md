@@ -24,4 +24,4 @@ The steps outlined in [[0. Prerequisites to contributing]] are represented by th
 
 # Have a question?
 
-You can reach out to the broader COSIMA community by creating a post (or search for an existing one) in the [ACCESS-Hive](https://forum.access-hive.org.au/c/cosima/29). Don't be shy!
+You can reach out to the broader COSIMA community by creating a post (or search for an existing one) in the [ACCESS-Hive](https://forum.access-hive.org.au/c/cosima/29). Don't be shy! ✨❤️🪅
