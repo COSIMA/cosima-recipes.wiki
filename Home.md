@@ -21,7 +21,7 @@ In this wiki you can learn how to contribute to the recipes in three different w
 The steps outlined in [[0. Prerequisites to contributing]] are represented by the blue arrows; the steps in [[1. Working on a recipe]] by the orange arrows; and the steps in [[2. Reviewing pull requests]] by the green arrows.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9ddd45ea-7b05-48da-9027-b6d1ed62e84e" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/10ef0dd3-0146-4f98-94b6-13a8d9b935f7" width="1000"/>
 </p>
 
 # Have a question?
