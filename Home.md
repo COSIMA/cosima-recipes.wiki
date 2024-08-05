@@ -1,4 +1,6 @@
-Welcome to the cosima-recipes wiki!
+# Cookbook of Recipes 📒👩🏽‍🍳🥘
+
+Welcome to the wiki!
 
 ["COSIMA exists to reap the benefits of collaboration"](https://cosima.org.au/index.php/about-2/ethics/). **We welcome and encourage contributions from everyone**, be that contribution in the form of:
 
