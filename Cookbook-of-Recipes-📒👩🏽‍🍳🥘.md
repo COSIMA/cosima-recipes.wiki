@@ -5,7 +5,7 @@ Welcome to the cosima-recipes wiki!
 - A question (via a new [issue](https://github.com/COSIMA/cosima-recipes/issues)) about something that doesn't make sense to you.
 - Reporting a bug 🐞, that is, something that doesn't seem to be working (again, via a new [issue](https://github.com/COSIMA/cosima-recipes/issues)).
 - An idea or suggestion for improvement (you can see examples of these on this repository's [Issues](https://github.com/COSIMA/cosima-recipes/issues)).
-- Code for something you feel it's useful but we don't have an example/tutorial yet.
+- Code for something you feel it's useful but we don't have a recipe nor a tutorial yet.
 - A new tool (like the python package to run [regional configurations of mom6](https://github.com/COSIMA/regional-mom6)).
 
 If you are new to the community, before contributing, there are some things you should do to set up your own "version" of the recipes to work from. For steps on how to set up this workflow, check out [[0. Prerequisites to contributing]].
