@@ -3,8 +3,6 @@ Anyone. You just need access to `gadi` and membership to a couple of projects. D
 
 # How can I know what experiments are available in the COSIMA community?
 
-# Using a COSIMA model experiment for my own work
-
 # I have a doubt/problem
 
 You can start by searching the [Issues](https://github.com/COSIMA/cosima-recipes/issues) to see if someone has had a similar question/problem before. Remember to include closed issues in your query. 
