@@ -18,6 +18,8 @@ In this wiki you can learn how to contribute to the recipes in three different w
 2. You want to review contributions someone else has done, that is in the "waiting list" (also known as pull request), and needs approval before merging to the main branch of the recipes. See [[2. Reviewing pull requests]].
 3. You have an idea/suggestion but you'd like input before acting on it, or you found a bug in a recipe, etc. Create an [Issue](https://github.com/COSIMA/cosima-recipes/issues)!
 
+There's also useful information on contribution in the [documentation](https://cosima-recipes.readthedocs.io/en/latest/contributing.html).
+
 # Workflow diagram
 
 The steps outlined in [[0. Prerequisites to contributing]] are represented by the blue arrows; the steps in [[1. Working on a recipe]] by the orange arrows; and the steps in [[2. Reviewing pull requests]] by the green arrows.
